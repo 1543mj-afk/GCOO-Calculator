@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GCOO 계산기</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🚲 GCOO 계산기</h1>
+
+    <div class="card">
+
+        <label>거리 (km)</label>
+        <input type="number" id="distance" placeholder="예 : 5.1">
+
+        <label>예상 시간 (분)</label>
+        <input type="number" id="time" placeholder="예 : 21">
+
+        <label>평균 속도 (km/h)</label>
+        <input type="number" id="speed" value="25">
+
+        <label>할인율</label>
+
+        <input
+            type="range"
+            id="discount"
+            min="0"
+            max="100"
+            value="5"
+            oninput="discountValue.innerText=this.value+'%'">
+
+        <div id="discountValue">5%</div>
+
+        <button onclick="calculate()">
+            계산하기
+        </button>
+
+    </div>
+
+    <div class="result" id="result">
+
+        계산 결과가 여기에 표시됩니다.
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
